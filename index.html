@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trova Lavoro - MyFindJob</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="barraRicerca">
+            <label for="jobTitle">Posizione lavorativa:</label>
+
+            <input id="jobTitle" type="text" placeholder="es. Customer">
+
+            <label for="jobLocation">Località:</label>
+
+            <input id="jobLocation" type="text" placeholder="es. New York">
+
+            <button id="doSearch">Cerca</button>
+        </div>
+
+        <div id="results"></div>
+        <p id="totale" style="display: none;">Totale risultati trovati: <span id="count">0</span></p>
+
+
+    </div>
+    <script src="scaricabile.js"></script>
+</body>
+
+</html>
